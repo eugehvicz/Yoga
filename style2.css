@@ -13,9 +13,9 @@ body {
 }
 
 
-.navbar {
+.nav {
     background: #f8e4e4;
-    padding: 20px 20px;
+    padding: 10px 10px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -25,18 +25,19 @@ body {
   width: 150px;
 }
 
-.navbar ul {
+.nav ul {
     list-style: none;
     display: flex;
     gap: 20px;
     padding: 0;
 }
 
-.navbar a {
+.nav a {
     text-decoration: none;
     font-weight: 600;
     color: #5a3e3e;
-    font-size: 20px;
+    font-size: 18px;
+    
 }
 
 

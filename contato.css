@@ -42,7 +42,7 @@ nav a {
 align-items: center;
   font-weight: bold;
   color: var(--marrom);
-  font-size: 20px;
+font-size: 18px;
 }
 .contato-container {
   padding: 25px 20px;
