@@ -1,0 +1,156 @@
+:root {
+  --rosa: #d7b1b1;
+  --rosa-clara: #e6c7c7;
+  --marrom: #5a3e3e;
+  --branco: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e7c6c6;
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar {
+    background: #f8e4e4;
+    padding: 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+  width: 150px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #5a3e3e;
+    font-size: 20px;
+}
+
+
+
+
+.mod-title {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.mod-title h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #5a3e3e;
+}
+
+.mod-title p {
+    max-width: 500px;
+    margin: auto;
+    color: #5a3e3e;
+}
+
+
+.mod-card {
+    background: #f1d3d3;
+    margin: 20px;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mod-card img.mod-img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.mod-card .text h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #5a3e3e;
+}
+
+.mod-card p {
+    font-size: 14px;
+    color: #5a3e3e;
+    line-height: 1.4;
+}
+
+
+
+
+.btn {
+    display: inline-block;
+    background: #5a3e3e;
+    color: #fff;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #5a3e3e;
+    font-size: 14px;
+}
+
+
+
+@media (min-width: 768px) {
+
+    .mod-title h1 {
+        font-size: 40px;
+    }
+
+    .mod-title p {
+        font-size: 18px;
+    }
+
+  
+    .mod-card {
+        flex-direction: row;
+        align-items: center;
+        padding: 30px;
+        margin: 40px auto;
+        max-width: 900px;
+        gap: 40px;
+    }
+
+    .mod-card img.mod-img {
+        width: 50%;
+    }
+
+    .mod-card .text h2 {
+        font-size: 26px;
+    }
+
+    .mod-card p {
+        font-size: 16px;
+        max-width: 350px;
+    }
+
+    
+   
+   
+
+}
